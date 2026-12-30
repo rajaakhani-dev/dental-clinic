@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book dental appointments at Akhani Dental Care in Karachi.">
+  <title>Akhani Dental Care | Karachi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <a href="#home" class="logo">
+      <span class="logo-icon">✚</span>
+      Akhani Dental
+    </a>
+
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="menuBtn" class="menu-btn">☰</button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">PREMIUM DENTAL CARE</span>
+
+      <h1>Healthy Teeth.<br>Beautiful Smile.</h1>
+
+      <p>
+        Experience modern dental treatments with
+        professional care in Karachi, Pakistan.
+      </p>
+
+      <a href="#appointment" class="btn">
+        Book Appointment →
+      </a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="section-heading">
+      <span class="tag">OUR EXPERTISE</span>
+      <h2>Dental Services</h2>
+      <p>Professional treatments for your beautiful smile.</p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="service-icon">🦷</div>
+        <h3>General Dentistry</h3>
+        <p>Routine checkups and dental examinations.</p>
+      </article>
+
+      <article class="card">
+        <div class="service-icon">✨</div>
+        <h3>Teeth Whitening</h3>
+        <p>Cosmetic treatments for a brighter smile.</p>
+      </article>
+
+      <article class="card">
+        <div class="service-icon">🩺</div>
+        <h3>Root Canal</h3>
+        <p>Professional treatment for infected teeth.</p>
+      </article>
+
+      <article class="card">
+        <div class="service-icon">😁</div>
+        <h3>Orthodontics</h3>
+        <p>Braces and teeth alignment treatments.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section id="doctors">
+    <div class="section-heading">
+      <span class="tag">MEDICAL TEAM</span>
+      <h2>Meet Our Doctors</h2>
+    </div>
+
+    <div class="cards">
+
+      <article class="doctor-card">
+        <img
+          src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=85"
+          alt="Illustrative female doctor portrait">
+        <div class="doctor-info">
+          <h3>Dr. Ayesha Khan</h3>
+          <p>General Dentist</p>
+          <a href="#appointment" class="small-btn">Book Now</a>
+        </div>
+      </article>
+
+      <article class="doctor-card">
+        <img
+          src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&q=85"
+          alt="Illustrative male doctor portrait">
+        <div class="doctor-info">
+          <h3>Dr. Ahmed Ali</h3>
+          <p>Dental Surgeon</p>
+          <a href="#appointment" class="small-btn">Book Now</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Appointment -->
+  <section id="appointment">
+    <div class="section-heading">
+      <span class="tag">ONLINE BOOKING</span>
+      <h2>Book Appointment</h2>
+      <p>Fill in your details to request an appointment.</p>
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+      <label for="patient">Patient Name</label>
+      <input
+        type="text"
+        id="patient"
+        placeholder="Enter your full name"
+        required>
+
+      <label for="phone">Phone Number</label>
+      <input
+        type="tel"
+        id="phone"
+        placeholder="03XXXXXXXXX"
+        pattern="03[0-9]{9}"
+        title="Enter an 11-digit Pakistani mobile number"
+        required>
+
+      <label for="doctor">Select Doctor</label>
+      <select id="doctor" required>
+        <option value="">Choose Doctor</option>
+        <option value="Dr. Ayesha Khan">Dr. Ayesha Khan</option>
+        <option value="Dr. Ahmed Ali">Dr. Ahmed Ali</option>
+      </select>
+
+      <label for="service">Select Treatment</label>
+      <select id="service" required>
+        <option value="">Choose Treatment</option>
+        <option>General Dentistry</option>
+        <option>Teeth Whitening</option>
+        <option>Root Canal</option>
+        <option>Orthodontics</option>
+      </select>
+
+      <label for="date">Appointment Date</label>
+      <input type="date" id="date" required>
+
+      <label for="time">Appointment Time</label>
+      <select id="time" required>
+        <option value="">Choose Time</option>
+        <option>10:00 AM</option>
+        <option>11:00 AM</option>
+        <option>12:00 PM</option>
+        <option>02:00 PM</option>
+        <option>03:00 PM</option>
+        <option>04:00 PM</option>
+        <option>05:00 PM</option>
+        <option>06:00 PM</option>
+      </select>
+
+      <button type="submit" class="btn">
+        Confirm Appointment
+      </button>
+
+      <p id="message" role="status"></p>
+
+    </form>
+  </section>
+
+  <!-- Booking History -->
+  <section id="history">
+    <div class="section-heading">
+      <span class="tag">MY BOOKINGS</span>
+      <h2>Appointment History</h2>
+      <p>Bookings saved in this browser.</p>
+    </div>
+
+    <div id="bookingList" class="cards"></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Akhani Dental Care</h2>
+    <p>📍 Clifton, Karachi, Pakistan</p>
+    <p>🕒 Monday – Saturday | 10 AM – 8 PM</p>
+  </section>
+
+  <footer>
+    © 2026 Akhani Dental Care. All Rights Reserved.
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
